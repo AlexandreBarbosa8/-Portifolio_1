@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alexandre Vieira Barbosa — Portfólio</title>
+  <meta name="description" content="Alexandre — 17, Itabira/MG. Estagiário (Analista de Dados). HTML, CSS, MySQL e C#." />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Switch de tema (CSS-only) -->
+  <input type="checkbox" id="themeSwitch" class="visually-hidden" aria-label="Alternar tema">
+
+  <!-- APP -->
+  <div id="app">
+    <!-- BG decor -->
+    <div aria-hidden="true" class="bg">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="hdr">
+      <div class="container nav">
+        <a class="brand" href="#home" aria-label="Início">
+          <span class="logo">A</span>
+          <span class="brand-name">Alexandre <b>Vieira Barbosa</b></span>
+        </a>
+        <nav>
+          <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+          <div class="menu" id="menu">
+            <a href="#home">Início</a>
+            <a href="#about">Sobre</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#highlights">Destaques</a>
+            <a href="#projects">Projetos</a>
+            <a href="#contact">Contato</a>
+            <a class="chip" href="./curriculo.pdf" target="_blank" rel="noopener">Currículo</a>
+            <!-- Botão do tema controla o checkbox -->
+            <label for="themeSwitch" class="chip ghost theme-btn">
+              <span class="t-light">Tema: Claro</span>
+              <span class="t-dark">Tema: Escuro</span>
+            </label>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="kicker">Itabira • 17 anos • COTEMIG</span>
+            <h1 class="display keep-one-line">Crio soluções, <span class="highlight">não desculpas.</span></h1>
+            <p class="sub">
+              Estagiário como <b>Analista de Dados</b> — foco em <b>MySQL</b> e organização da informação.
+              Front com <b>HTML</b> e <b>CSS</b>. Estudando <b>C#</b>.
+            </p>
+            <ul class="facts">
+              <li class="pill">Inglês: Intermediário</li>
+              <li class="pill">Objetivo: abrir minha empresa</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn primary ripple" href="#projects">Ver projetos</a>
+              <a class="btn ghost ripple" href="mailto:w78ale@gmail.com">E-mail</a>
+              <a class="btn ghost ripple" href="https://www.linkedin.com/in/alexandre-vieira-barbosa-548b6b2bb" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+
+          <figure class="hero-photo tilt">
+            <div class="frame">
+              <img src="img/alexandre.jpg" alt="Foto de Alexandre Vieira Barbosa">
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">// Sobre mim</h2>
+          <div class="about-grid">
+            <article class="card">
+              <p>Sou o <b>Alexandre</b>, 17 anos, de <b>Itabira/MG</b>. Estudo no <b>COTEMIG (Ensino Médio Técnico)</b> e faço estágio como <b>analista de dados</b>, trabalhando com consultas e modelagem em <b>MySQL</b>.</p>
+              <p>Base em <b>HTML</b> e <b>CSS</b> para interfaces limpas e responsivas, e estudo <b>C#</b> para fortalecer a lógica. Gosto de processos claros, métricas e evolução contínua.</p>
+            </article>
+
+            <aside class="card links">
+              <h3>Contatos & links</h3>
+              <a class="row-link ripple" href="mailto:w78ale@gmail.com">→ E-mail: w78ale@gmail.com</a>
+              <a class="row-link ripple" href="https://www.linkedin.com/in/alexandre-vieira-barbosa-548b6b2bb" target="_blank" rel="noopener">→ LinkedIn</a>
+              <a class="row-link ripple" href="https://alexandrebarbosa8.github.io/Site-E-commerce/" target="_blank" rel="noopener">→ Demo: Site E-commerce</a>
+              <a class="row-link ripple" href="https://wa.me/5531998913008" target="_blank" rel="noopener">→ WhatsApp</a>
+              <a class="row-link ripple" href="./curriculo.pdf" target="_blank" rel="noopener">→ Currículo (PDF)</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- HABILIDADES -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title">// Habilidades</h2>
+          <p class="section-lead">Níveis informados pelo cliente (autoavaliação).</p>
+
+          <div class="skills-donut-grid">
+            <!-- 70% em verde (forçado via CSS) -->
+            <div class="donut-card tilt">
+              <div class="donut-wrap">
+                <svg class="donut" viewBox="0 0 120 120" aria-label="HTML 70%">
+                  <circle class="track" cx="60" cy="60" r="50"/>
+                  <circle class="fill f70" cx="60" cy="60" r="50"/>
+                </svg>
+                <div class="donut-center"><span class="pct">70%</span></div>
+              </div>
+              <strong>HTML</strong><small>Intermediário</small>
+            </div>
+
+            <div class="donut-card tilt">
+              <div class="donut-wrap">
+                <svg class="donut" viewBox="0 0 120 120" aria-label="CSS 70%">
+                  <circle class="track" cx="60" cy="60" r="50"/>
+                  <circle class="fill f70" cx="60" cy="60" r="50"/>
+                </svg>
+                <div class="donut-center"><span class="pct">70%</span></div>
+              </div>
+              <strong>CSS</strong><small>Intermediário</small>
+            </div>
+
+            <div class="donut-card tilt">
+              <div class="donut-wrap">
+                <svg class="donut" viewBox="0 0 120 120" aria-label="MySQL 70%">
+                  <circle class="track" cx="60" cy="60" r="50"/>
+                  <circle class="fill f70" cx="60" cy="60" r="50"/>
+                </svg>
+                <div class="donut-center"><span class="pct">70%</span></div>
+              </div>
+              <strong>MySQL</strong><small>Intermediário</small>
+            </div>
+
+            <div class="donut-card tilt">
+              <div class="donut-wrap">
+                <svg class="donut" viewBox="0 0 120 120" aria-label="C# 70%">
+                  <circle class="track" cx="60" cy="60" r="50"/>
+                  <circle class="fill f70" cx="60" cy="60" r="50"/>
+                </svg>
+                <div class="donut-center"><span class="pct">70%</span></div>
+              </div>
+              <strong>C#</strong><small>Intermediário</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DESTAQUES -->
+      <section id="highlights" class="section">
+        <div class="container">
+          <h2 class="section-title">// Destaques</h2>
+          <div class="hi-grid">
+            <article class="hi-card card tilt">
+              <h3>Estágio — Analista de Dados</h3>
+              <p>Consultas e modelagem em <b>MySQL</b>, organização de dados e apoio a relatórios.</p>
+              <div class="badges"><span class="badge">MySQL</span><span class="badge">Planilhas</span></div>
+            </article>
+            <article class="hi-card card tilt">
+              <h3>COTEMIG — Ensino Médio Técnico</h3>
+              <p>Fundamentos de <b>HTML</b>, <b>CSS</b>, <b>C#</b> e bancos de dados.</p>
+              <div class="badges"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">C#</span><span class="badge">MySQL</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETOS -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">// Projetos</h2>
+          <div class="projects-grid">
+            <article class="project card tilt">
+              <div class="content">
+                <header class="phead">
+                  <h3>Site E-commerce</h3><span class="stack">HTML • CSS</span>
+                </header>
+                <p>Landing estática e responsiva, com foco em vitrine e CTA.</p>
+                <div class="actions">
+                  <a class="btn ghost ripple" href="https://alexandrebarbosa8.github.io/Site-E-commerce/" target="_blank" rel="noopener">Ver demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="project card hollow"><p>Sem projetos por enquanto — próximos em breve.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">// Contato</h2>
+        <form id="contactForm" class="form-grid" novalidate>
+            <div class="input-floating">
+              <input id="nome" name="nome" type="text" placeholder=" " minlength="2" required />
+              <label for="nome">Nome</label>
+              <span class="error" id="err-nome">Digite ao menos 2 caracteres.</span>
+            </div>
+
+            <div class="input-floating">
+              <input id="telefone" name="telefone" type="tel" placeholder=" " required />
+              <label for="telefone">Telefone (DDD)</label>
+              <span class="error" id="err-telefone">Telefone inválido.</span>
+            </div>
+
+            <div class="input-floating">
+              <input id="email" name="email" type="email" placeholder=" " required />
+              <label for="email">Email</label>
+              <span class="error" id="err-email">Informe um e-mail válido.</span>
+            </div>
+
+            <div class="input-floating full">
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder=" " minlength="10" required></textarea>
+              <label for="mensagem">Mensagem</label>
+              <small class="count" id="count">0/300</small>
+              <span class="error" id="err-mensagem">Escreva pelo menos 10 caracteres.</span>
+            </div>
+
+            <div class="full">
+              <button class="btn primary ripple" id="submitBtn" type="submit">
+                <span class="btn-label">Enviar</span>
+                <span class="btn-loader" aria-hidden="true"></span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container foot">
+        <small>© <span id="year"></span> Alexandre Vieira Barbosa</small>
+        <div class="social">
+          <a class="chip" href="./curriculo.pdf" target="_blank" rel="noopener">Currículo</a>
+          <a class="chip" href="https://www.linkedin.com/in/alexandre-vieira-barbosa-548b6b2bb" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="chip" href="https://alexandrebarbosa8.github.io/Site-E-commerce/" target="_blank" rel="noopener">E-commerce</a>
+          <a class="chip" href="https://wa.me/5531998913008" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="chip" href="mailto:w78ale@gmail.com">E-mail</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <header class="modal-header">
+          <button class="close ripple" id="modalClose" aria-label="Fechar modal">Fechar ✕</button>
+        </header>
+        <h3 id="modalTitle">Projeto</h3>
+        <p id="modalBody">Detalhes em breve.</p>
+      </div>
+    </div>
+  </div><!-- /#app -->
+
+  <script src="./scripts.js" defer></script>
+</body>
+</html>
